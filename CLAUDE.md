@@ -1,0 +1,2 @@
+# Claude Code project instructions
+Read `.specify/memory/constitution.md`, `specs/001-offline-mesh/spec.md`, `plan.md`, `tasks.md` and `docs/SDD_MeshTalk.md`. Constitution and explicit user requirements prevail. Resolve inconsistencies via clarify and ADR, not silent changes. Use Spec Kit commands installed by official CLI. Do not overwrite completed tasks or fabricate hardware validation. Build incrementally, update tasks only with evidence, use tests first. No internet permission in final APK.
